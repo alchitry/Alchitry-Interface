@@ -116,7 +116,7 @@ sealed class Board {
                 PortInterfaceType.INTERFACE_A
             )
         override val serialUsbDescriptor = usbDescriptor.copy(d2xxInterface = PortInterfaceType.INTERFACE_B)
-        override val bridgeFile = "/bridges/au_v2_35t.bin"
+        override val bridgeFile = "/bridges/au_v2_50t.bin"
         override val idCode = "0362C093"
         override val supportsRamLoading = true
     }
